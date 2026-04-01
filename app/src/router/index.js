@@ -19,7 +19,7 @@ const routes = [
   {
     path:'/cart',
     name: 'cart',
-    component: () => import(/* webpackChunkName: "cart" */ '../components/AppCart.vue')
+    component: () => import(/* webpackChunkName: "cart" */ '../views/AppCart.vue')
 
   }
 ]

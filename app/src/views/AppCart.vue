@@ -2,7 +2,8 @@
     <div>
         <div>
             <h2>Shopping Cart</h2>
-            <p>Items in cart: {{ cart.length }}</p>
+            <p>Items in cart: {{ $store.getters.cartItemCount }}</p>
+            <p>Total Price: ${{ $store.getters.cartTotalPrice }}</p>
         </div>
 
         <div>

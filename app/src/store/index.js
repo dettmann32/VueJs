@@ -16,6 +16,14 @@ export default createStore({
     cart:[]
   },
   getters: {
+
+    cartItemCount(state) {
+      return state.cart.length;
+    },
+
+    cartTotalPrice(state) {
+      return state.cart.reduce((total, product) => total + product.price, 0);
+    }
   },
   mutations: {
 
